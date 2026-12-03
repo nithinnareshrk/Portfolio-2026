@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     "Product Designer specializing in enterprise SaaS, workflow systems, and scalable digital products—transforming operational complexity into intuitive experiences through structure and systems thinking.",
 };
 
+import { Analytics } from "@vercel/analytics/next";
 import { ModalProvider } from "@/context/ModalContext";
 import ResumeModal from "@/components/ResumeModal";
 import ContactModal from "@/components/ContactModal";
@@ -37,6 +38,7 @@ export default function RootLayout({
           <ResumeModal />
           <ContactModal />
         </ModalProvider>
+        <Analytics />
       </body>
     </html>
   );
